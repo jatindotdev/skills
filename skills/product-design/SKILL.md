@@ -36,11 +36,15 @@ Check: the meaning fits in one sentence, and each claim is verified or deleted. 
 ### 2. Study references (principles, not layouts)
 Pick three to five comparable products, ideally the ones the audience already trusts. Capture each at desktop (1440 wide) and phone (390 wide), light and dark, reduced motion on and off, in a separate browser profile on its own port, signing in and submitting nothing. Per reference write five lines: **the one idea**, **the principle to take**, **what to avoid**, **what would not work for your product**, **what you could not confirm**. Never copy layouts, words, animations, imagery or code. Details and a worked example: `references/page.md`.
 
+**Ask the owner for one page they love before drawing anything.** Words like "wonderful" or "stands out" do not say what they mean by it. One link does, and it costs less than three rejected designs.
+
 Check: each reference has all five lines, and one of them is a "would not work here".
 
 ### 3. Product identity and three directions
 For a page, read `references/page.md` before proposing directions. Find the moment that makes this product worth using. Decide how much identity it should share with its parent site. When the owner wants an independent identity, make that freedom specific to this surface and keep the shared quality standards.
 Propose three directions that differ in the signature idea, not in colour. Each says: first screen, the signature moment, what moves, what is real and what is staged, effort and risk, fit with the design language. End with a recommendation and why, and name what you cut.
+
+If the owner rejects every direction, do not polish them. The taste was wrong, not the details. Ask for or study a reference, say what it does that yours did not, name what you will not copy from it, and bring new directions. Then prototype only the recommended one.
 
 Check by hiding the name and logo. Could a competing product use the same page unchanged? Could two directions become identical with a palette swap? Revise either case. Recommend which concepts to prototype and agree on the shortlist.
 
@@ -102,7 +106,7 @@ A stranger sees the product's name, what it is in one line, the proof of the one
 | An app icon, logo, favicon, tile, or a "this looks off" report | `references/icons.md` (build with `app-icons`) |
 | A README | `references/readme.md` |
 | Documentation for a product | `references/docs.md` |
-| Hover, press, copy buttons, switches and other small interactions | `references/interactions.md` |
+| Hover, press, copy buttons, switches, page openings and morphs | `references/interactions.md` |
 | A launch, a post, a clip | `references/launch.md` |
 | A board, a review, or approval | `references/review.md` |
 | General craft: type, spacing, colour, contrast, motion, accessibility | `references/craft.md` |

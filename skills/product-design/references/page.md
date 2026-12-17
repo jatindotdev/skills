@@ -31,6 +31,17 @@ Rules:
 
 Lead with the name, a plain promise, one primary action and enough evidence to understand the promise. The demo can be the hero. Let its shape determine the layout. Use the rest of the page to explain the same task or answer doubts in the order they arise. Cut a section if the reader loses nothing.
 
+## A home page for several products
+
+The page belongs to the studio, so its idea comes from the studio's own mark or name, not from one product and not from a borrowed picture.
+
+- **Look at the logo first.** Its shape can be the layout and its parts can be the controls. A mark that is a home with a dot in it became a page of rooms, with the dot as the open room's button.
+- **Do not decorate with a scene.** A generated illustration with a building per product says nothing about the products, needs new art for each one, and looks like everyone else's. Restraint reads as confidence: flat colour, one sentence, one button, one size of heading.
+- **One product at a time,** each in its own colour, with a real moment from the app: the result it gives, not its home screen.
+- **The products you are not looking at need design too.** An icon and a name on a tall empty panel reads as unfinished. Draw each product's own mark at the panel's size and let it act out what the product does on hover and focus, and once by itself after the page opens, so people learn that the panels are alive.
+- Keep the product's name in view when it is open. Say what the studio is in one line. Check what today's page links to (downloads, policies, support) and tell the owner what leaves.
+- Say how many products the layout holds before it has to change.
+
 ## Studying references
 
 Do this before directions (SKILL.md step 2). Method:
@@ -60,6 +71,13 @@ Hold the task and evidence constant. Change what visitors experience. For each d
 - If the idea depends on interaction, let the reviewer try it. Reuse a small recorded session. Label excerpts and simulated controls. Show a meaningful first frame, the action, the result and a way back. Keep demos local and separate from real installs, writes or sessions.
 - Give each concept the same test. Can someone explain the product in three seconds, discover the interaction, predict what will happen, see what changed and find the primary action? Check with touch, keyboard and no motion. Recommend the strongest answer and name the trade-off.
 - Agreement to explore authorizes the prototypes. Build the selected direction after approval. Compare fresh captures against it, including intermediate widths, copy failure and repeated interaction. Put the built captures beside the design. Preserve existing routes, verify the link card and check inbound links when publishing is authorized.
+
+### Captures that tell the truth
+
+- **Draw desktop at a real desktop width.** Scaled-down pages hide colliding letters, uneven baselines and the fold.
+- Open every before and after capture and look at it. A "light" capture that is really the dark page passes every automatic check.
+- Before and after in a scene are the same size and the same screen, so only the thing that matters changes.
+- If a scene needs a drawn stand-in, look for another true moment first. There is usually one already captured.
 
 ### Make a capture move
 
@@ -99,6 +117,9 @@ One recorded session showed a CLI flipping an iOS switch. An editorial version p
 - Designed at 390 wide, not shrunk from desktop. Stack to one column. Terminal lines wrap, nothing scrolls sideways.
 - Tables keep two columns and the numbers never wrap.
 - A demo has a tap path. A hover-only detail is a hint, not the only way.
+- Choose the stacking width from what the widest layout needs, not from a device list. Between the two, give the open part its room by slimming the rest.
+- Hold a phone sideways. A block taller than the screen never reaches a 50% visible threshold, so whatever waits for it never shows.
+- Put stacked text, buttons and picture in normal flow. Absolute positions collide as soon as a line wraps.
 - Check both iOS Safari and Android Chrome widths when the page has interaction.
 
 ## 404 or placeholder pages

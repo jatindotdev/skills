@@ -29,6 +29,27 @@ How hover, press, copy and switches should behave on a page. For timing and easi
 - A new checkmark draws in while the old one fades.
 - Hover previews, press acts. When the pointer leaves, return to the last thing that was chosen.
 
+## Openings and morphs
+
+An opening is the first thing anyone sees. If it stutters, the whole page feels cheap.
+
+- **A morph is one thing becoming another.** If the first shape fades out while the second fades in, that is a cross-fade, and people notice. Build the first shape out of the same pieces as the second: the same count, each lying exactly under what it becomes. Then change their corners, fill, colour and gaps.
+- **Change one thing after another, as one shape.** First the shape fills, whole, towards a point that means something. Then it divides. Filling piece by piece with a stagger leaves stair steps and slits.
+- **Take on the new colours while filling,** so there is never a full screen of plain white or black in between.
+- **Keep the real content see-through over the pieces** and swap at the moment both look identical.
+- **Nothing pops in and nothing holds still.** The first shape eases in, and each part starts before the last one ends.
+- **Only transform, opacity and clip-path.** Animating left, width or height lays the page out again on every frame.
+- About 1.5 seconds at most. Play it once. Skip it when people arrive from another page of the site.
+- **A press during the opening ends it** and does what was asked. Widening the window later does not replay it.
+- **Rest on the result.** Style the end state as the normal one and let a script hold the start. Then no script, a failed script and reduced motion all show a finished page.
+- **Film it.** Pause every animation, set each one's time, and tile about twelve stills. Faults show at once: a dot that slides while it should grow, pieces that float apart, a label that arrives early.
+- **Time true first loads,** not replays: replays are warm and hide the stalls visitors get. Look at the slowest frames, not the average.
+
+CSS that catches people out:
+- `translate` applies before `scale`, and `transform` after it. Move with `translate` if another animation scales the same element, or the scale shrinks the move too.
+- `rotate` applies before `transform`, so a rotated thing falls sideways when `transform` moves it. Move it with `translate`.
+- A reduced-motion rule for `*` does not reach `::before` and `::after`. List them, and recheck after adding one.
+
 ## Easy to miss
 
 - **Forced colours:** text shadows and backgrounds disappear. Anything that carries meaning needs a real element or a system colour.
@@ -39,4 +60,4 @@ How hover, press, copy and switches should behave on a page. For timing and easi
 
 ## Check
 
-At 320, 390, 600, 768, 1024, 1440 and 1920 wide: nothing shifts on copy, run, reset or failure, and nothing overflows. Then light and dark, touch, keyboard, rapid repeats, forced colours and reduced motion.
+At 320, 390, 600, 768, 1024, 1280, 1440 and 1920 wide, a short laptop (1280 x 640) and a phone held sideways. Measure overlaps between text and pictures with a script in every state, not by eye. At each: nothing shifts on copy, run, reset or failure, and nothing overflows. Then light and dark, touch, keyboard, rapid repeats, forced colours and reduced motion.

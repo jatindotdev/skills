@@ -33,7 +33,7 @@ List what the project needs that its kit lacks. Each is a proposal: the nearest 
 Who: a fresh agent that did not draw or build it and has no memory of the work.
 Brief: name the files (boards, tokens, contracts, the guide and this checklist). Do not say "these are done" or "check that this is right". Do not include the author's summary. Give a time cap and "do not fix anything".
 Output: one line per checklist item, `PASS`, `FAIL` or `NOT CHECKED`, with evidence (a file and line, a measured number, a screenshot path), then a summary with blockers first. "Looks fine" is not evidence. `FAIL` says expected and found. `NOT CHECKED` says why and counts as not passed.
-The author may fix and ask again. The reviewer does not soften a rule it thinks is wrong; it adds a separate note.
+A reviewer who looks at the pictures and presses things finds what the author's own checks pass. Ask for both reviews even when every check is green. The author may fix and ask again. The reviewer does not soften a rule it thinks is wrong; it adds a separate note.
 
 Review 2 adds, against the approved drawing: new captures numbered beside the board's figures; measured sizes, radii, fills and contrast in light and dark; focus order and keys; every state exists in the build; Reduce Motion, Reduce Transparency and Increase Contrast each tried; screen reader names and values; labels do not wrap at the smallest width with the longest string; copy matches the board; motion watched, not only measured; mobile on both platforms, before and after. Then the board is updated with real captures of what was built.
 
