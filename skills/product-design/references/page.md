@@ -33,7 +33,7 @@ Target: a few screens tall. Cut a block if the reader loses nothing.
 ## Studying references
 
 Do this before directions (SKILL.md step 2). Method:
-- Visit each page with a separate browser profile on its own port, localhost-style isolation from the owner's main browser. Submit, sign in and download nothing. Close the profile and its tabs afterwards.
+- Visit each page in a separate browser profile on its own port, apart from the owner's main browser. Submit, sign in and download nothing. Close the profile and its tabs afterwards.
 - Capture 1440 x 900 and 390 x 844 at DPR 2, light and dark where the page supports both, normal and reduced motion. Name files by site and state.
 - Read the page's own stylesheet and DOM for facts (colour scheme, fonts, whether a motion media query exists). Say "not found" or "not confirmed" instead of guessing.
 - Per reference, write: first screen in 3 seconds, the one idea, icon use, type and layout, motion, phone behaviour, copy and call to action, what is distinctive, what is weak, principles to take, things to avoid.
