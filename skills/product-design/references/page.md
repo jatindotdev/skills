@@ -2,6 +2,13 @@
 
 Read before drafting a page. Goal: someone lands, understands what the product means, trusts it, and does the one action.
 
+## Find the product’s identity
+
+- Start with one real use. What does the person see, what does the product do, and what changes? Collect the actual input, output and visible result before sketching. Find the moment someone would point to while explaining it.
+- Decide what the page inherits. A family layout helps recognition and costs less to maintain. An independent page can make a distinctive behaviour easier to understand. Explain the trade-off. When approved, let the product own its navigation, type, spacing, colour, imagery and voice. Record the exception locally. Keep accessibility, performance and truthful claims in either direction.
+- Give each choice a job. A type contrast can separate a human request from machine output. An accent can connect a command to its target. An object can teach someone how to operate the demo. Remove styling that competes with that moment.
+- Cover the logo and read the page without the headline. What still identifies the product? If the answer is just a familiar category aesthetic, return to the real use.
+
 ## The signature idea
 
 Every page has one object that is the product's meaning. Pick it before layout.
@@ -17,18 +24,12 @@ Every page has one object that is the product's meaning. Pick it before layout.
 Rules:
 - The page's meaning is one object, not a list. Sections that do not support it go.
 - The icon can be the object when it echoes the product's one behaviour (a badge seating in a notch for "one driver at a time"). Do not animate the icon in the hero; let the demo move it.
-- A product with no GUI has no screenshot that explains it. A terminal block with real output is the picture.
+- For a CLI, look beyond the terminal. If a command changes something visible, show both sides and make their relationship obvious.
 - Keep a static state that tells the same story, so it reads on a phone, with Reduce Motion, and when a script fails.
 
-## Structure (short page)
+## Compose around the proof
 
-1. App bar: small icon and name, a few links. On a phone fold the links into one menu button.
-2. Hero: icon as an object, name, a kind line ("CLI for coding agents"), one pitch sentence, one short sentence of how, the one filled action, platform need and fine print under it.
-3. The signature object, directly under the action.
-4. Four to six short blocks, one question each (what does it print, who may use it, what does it need, how fast, what is left out). Each block is a heading and one or two lines, or a small table of numbers.
-5. Footer: licence, source, release notes.
-
-Target: a few screens tall. Cut a block if the reader loses nothing.
+Lead with the name, a plain promise, one primary action and enough evidence to understand the promise. The demo can be the hero. Let its shape determine the layout. Use the rest of the page to explain the same task or answer doubts in the order they arise. Cut a section if the reader loses nothing.
 
 ## Studying references
 
@@ -42,7 +43,7 @@ Cross-cutting patterns seen in this kind of study (verify again; do not assume):
 - The meaning is one object. The proof is attached to the picture. The weakest part of every page that has one is the feature grid.
 - The icon is a small constant in the nav and one big moment at the top. None animate it.
 - One accent per page, for meaning. First sentence strong, the rest grey. Short pages win. The action is plain and repeated. The platform need sits under it.
-- The phone cuts the interactive or heavy part first. Plan for that first.
+- Check which part of the proof survives on a phone and whether the action is still easy to find.
 
 Worked examples (public pages, principles only):
 - A fast editor's page puts a benchmark card over its own screenshot, with the method link and a replay. Take: proof beside the picture, one accent for the winner, "left out on purpose". Avoid: bars against named rivals you did not measure; losing the numbers on a phone.
@@ -51,7 +52,18 @@ Worked examples (public pages, principles only):
 
 ## Three directions
 
-Present three, each different in the signature idea. For each: first screen, signature moment, what moves (with durations) and what Reduce Motion does, real vs staged with the label ("Example output", "One real run", "Real capture"), effort, risk, and fit with the design language (anything beyond the kit is a proposal with a "Drawn" tag). Recommend one, usually the cheapest that shows the meaning, plus the lowest-cost proof card from another. Keep one as the second step.
+Hold the task and evidence constant. Change what visitors experience. For each direction describe the opening view, the thing to try, its result, visual choices, motion and static fallback, effort and risk. Include keeping the current page as a baseline. Recommend a shortlist based on clarity, distinctiveness, ease of use on a phone and upkeep.
+
+### Compare the finalists
+
+- Draw the agreed shortlist side by side on the existing canvas beside real captures of today. Give each a finished first screen, the rest of the page, desktop and phone layouts, and light and dark appearances.
+- If the idea depends on interaction, let the reviewer try it. Reuse a small recorded session. Label excerpts and simulated controls. Show a meaningful first frame, the action, the result and a way back. Keep demos local and separate from real installs, writes or sessions.
+- Give each concept the same test. Can someone explain the product in three seconds, discover the interaction, predict what will happen, see what changed and find the primary action? Check with touch, keyboard and no motion. Recommend the strongest answer and name the trade-off.
+- Agreement to explore authorizes the prototypes. Build the selected direction after approval. Compare fresh captures against it, including intermediate widths, copy failure and repeated interaction. Put the built captures beside the design. Preserve existing routes, verify the link card and check inbound links when publishing is authorized.
+
+### Example · Device
+
+One recorded session showed a CLI flipping an iOS switch. An editorial version paired the phone with the text an agent reads. Selecting a reference highlighted its control in cobalt. Running the command flipped the switch and showed the change. An instrument version put the same session on a display with physical-looking replay keys. The first made the mapping easier to see. The second made the sequence easier to explore. The reusable decision is which relationship matters most to the visitor. Other products need their own visual choices.
 
 ## Proof and numbers
 
@@ -64,9 +76,9 @@ Present three, each different in the signature idea. For each: first screen, sig
 ## Install block
 
 - One box above the fold with the command, one Copy button (the page's one filled button).
-- Two methods (package manager, script): a segmented picker. Put both commands in one grid cell so the box is as tall as the taller one in both states, and nothing moves. Measure it.
+- For two methods, link the secondary one from the guide or use a segmented picker when both need equal visibility. Put both commands in one grid cell so the box is as tall as the taller one in both states, and nothing moves. Measure it.
 - Recommend one first and say why in the hint. The other is one click away.
-- Copy confirms in place ("Copied") and keeps its width.
+- Copy confirms in place ("Copied") and keeps its width. On clipboard failure, select the command for manual copying.
 
 ## Link card and metadata
 
@@ -83,4 +95,4 @@ Present three, each different in the signature idea. For each: first screen, sig
 
 ## 404 or placeholder pages
 
-If the page exists today as a not-found page, draw it as "Today" beside the proposal, desktop and phone. Update the site's index, sitemap, README and the install script's docs in the same change.
+If the page exists today as a not-found page, draw it as "Today" beside the proposal, desktop and phone. Check the site index, sitemap, README and installer docs for stale links. Discuss new navigation or homepage UI separately.

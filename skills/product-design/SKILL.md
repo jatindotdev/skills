@@ -1,6 +1,6 @@
 ---
 name: product-design
-description: How the owner wants a product designed and presented, for any new or changed look. Use when designing a product page, landing page, app or logo icon, README, launch or link card, or when asked "how should this look", "what should the page show", "design this" or "review this design". Covers the design-first process (board, references, three directions, review) and the rules for what a page, icon, README and launch must prove.
+description: How the owner wants a product designed and presented, for any new or changed look. Use when designing a product page, landing page, app or logo icon, README, launch or link card, or when asked "how should this look", "what should the page show", "design this" or "review this design". Covers product identity, interactive page concepts, the design-first process (board, references, three directions, review) and the rules for what a page, icon, README and launch must prove.
 ---
 
 # Product design
@@ -38,16 +38,17 @@ Pick three to five comparable products, ideally the ones the audience already tr
 
 Check: each reference has all five lines, and one of them is a "would not work here".
 
-### 3. Directions (three, distinct)
+### 3. Product identity and three directions
+For a page, read `references/page.md` before proposing directions. Find the moment that makes this product worth using. Decide how much identity it should share with its parent site. When the owner wants an independent identity, make that freedom specific to this surface and keep the shared quality standards.
 Propose three directions that differ in the signature idea, not in colour. Each says: first screen, the signature moment, what moves, what is real and what is staged, effort and risk, fit with the design language. End with a recommendation and why, and name what you cut.
 
-Check: the three would produce visibly different pages. If two are the same page, replace one.
+Check by hiding the name and logo. Could a competing product use the same page unchanged? Could two directions become identical with a palette swap? Revise either case. Recommend which concepts to prototype and agree on the shortlist.
 
 ### 4. Draw it (board first)
-Draw today's state beside the proposal, desktop and phone, light and dark, every state (default, hover, focus, loading, error, empty). Captions say what to notice. Examples are labelled. Measure what you claim (heights, contrast), never judge by eye. Rules and checklist: `references/review.md`.
+Draw today’s state beside the shortlisted concepts at equal fidelity. Use the same real task for a fair comparison. Cover desktop and phone, light and dark, every state (default, hover, focus, loading, error, empty). Captions say what to notice. Examples are labelled. Measure what you claim (heights, contrast), never judge by eye. Rules and checklist: `references/review.md`.
 
 ### 5. Review, then approval
-A fresh agent checks the drawing and reports. Only then ask for approval, with an open-questions list that has a proposed answer for each question. Do not build before the yes.
+A fresh agent checks the drawing and reports. Give direct links, one thing to try in each concept, and your recommendation based on what the prototypes proved. Only then ask for approval, with an open-questions list that has a proposed answer for each question. Do not build before the yes.
 
 ### 6. Build, then review again
 Build from the approved drawing. A second fresh review compares the built thing to the drawing, with new captures beside it. Update every place that describes it (README, page, store text, docs, link card, posts) in the same piece of work.
@@ -81,7 +82,7 @@ A stranger sees the product's name, what it is in one line, the proof of the one
 - No layout shift: switching tabs, states or loading moves nothing around it. Put alternates in one grid cell so the box keeps the taller height. Measure it.
 - Breathing space from the spacing scale. Text fits its box with no awkward wraps; give cards a minimum width rather than squeezing more per row.
 - Lists and tables keep their height across states and scroll inside, never past the screen.
-- Plan the phone first. The heavy or interactive part is what gets cut there; decide what carries the claim when it is smaller.
+- Plan the phone first. Keep the signature idea usable by touch. Simplify the demo or show the decisive state if the full interaction cannot fit.
 - Light and dark both follow the OS, and assets swap with the mode instead of inverting.
 
 **Copy**
