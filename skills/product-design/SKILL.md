@@ -1,6 +1,6 @@
 ---
 name: product-design
-description: How the owner wants a product designed and presented, for any new or changed look. Use when designing a product page, landing page, app or logo icon, README, launch or link card, or when asked "how should this look", "what should the page show", "design this" or "review this design". Covers product identity, interactive page concepts, the design-first process (board, references, three directions, review) and the rules for what a page, icon, README and launch must prove.
+description: How the owner wants a product designed and presented, for any new or changed look. Use when designing a product page, landing page, app or logo icon, README, docs page, launch or link card, or when asked "how should this look", "what should the page show", "design this" or "review this design". Covers product identity, interactive page concepts, the design-first process (board, references, three directions, review) and the rules for what a page, icon, README, docs and launch must prove.
 ---
 
 # Product design
@@ -74,6 +74,8 @@ A stranger sees the product's name, what it is in one line, the proof of the one
 
 **Demos**
 - A demo shows one true piece of the product: one interaction, one outcome. Say it is interactive and say what is staged.
+- Everything that looks pressable works. If four rows light up on hover, all four do something.
+- Every result in a demo comes from running the real product once for that exact step. When the real result is disappointing, show it or fix the product. Never write a nicer one.
 - Touch has no hover. Give every demo a tap path and a static default that already tells the story.
 - Motion carries meaning (what changed, where it went), plays once, is short, and is off under `prefers-reduced-motion` (show the final state). Anything that loops has a pause control. Do not animate the icon in the hero.
 - Heavy media (video, canvas) costs a free-tier site. Prefer a few lines of DOM and CSS.
@@ -99,6 +101,8 @@ A stranger sees the product's name, what it is in one line, the proof of the one
 | A product or landing page, a link card, a 404 replacement | `references/page.md` |
 | An app icon, logo, favicon, tile, or a "this looks off" report | `references/icons.md` (build with `app-icons`) |
 | A README | `references/readme.md` |
+| Documentation for a product | `references/docs.md` |
+| Hover, press, copy buttons, switches and other small interactions | `references/interactions.md` |
 | A launch, a post, a clip | `references/launch.md` |
 | A board, a review, or approval | `references/review.md` |
 | General craft: type, spacing, colour, contrast, motion, accessibility | `references/craft.md` |
@@ -107,7 +111,7 @@ Read the reference before the first draft of that surface, not after.
 
 ## Order of a launch
 
-Icon, then page, then link card live, then clip, then the post. The link card must be live before any link is shared. An agent drafts; the owner posts. Details: `references/launch.md`.
+Icon, then page and docs, then link card live, then every link pointed at the page, then clip, then the post. The link card must be live before any link is shared. An agent drafts; the owner posts. Details: `references/launch.md`.
 
 ## Report format
 

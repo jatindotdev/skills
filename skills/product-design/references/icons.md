@@ -11,6 +11,13 @@ An icon is an identifier, not an explanation. Build and export with the `app-ico
 5. **Recommend one** with the reason and the risk, and name a second choice. Wait for a pick.
 6. **Then the finish** (depth, material, light), then every platform file from one build.
 
+## Before drawing a new one
+
+When the icon and its page don't match, try the current icon in the page's own colours first. It keeps the recognition already earned and costs one build. Draw new concepts only if the shape fails.
+- Take the ground, face and accent from the page. Test the accent in two or three tones: a bright accent that works as text can be heavy as a lit ball, and the page's dark-mode tone is often the better one.
+- One product, one mark. If the page header uses a different drawing from the icon, replace it.
+- Be honest about the options at 16 px. Name what each reads as (a letter, a lock, a wallet), and say when keeping today's is the better choice.
+
 ## Choosing the idea
 
 - Echo the product's behaviour, not its category. A phone for a phone tool, a terminal for a CLI and a padlock for access are stock. A badge seated in a corner says "one driver holds this".

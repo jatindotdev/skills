@@ -37,6 +37,8 @@ The author may fix and ask again. The reviewer does not soften a rule it thinks 
 
 Review 2 adds, against the approved drawing: new captures numbered beside the board's figures; measured sizes, radii, fills and contrast in light and dark; focus order and keys; every state exists in the build; Reduce Motion, Reduce Transparency and Increase Contrast each tried; screen reader names and values; labels do not wrap at the smallest width with the longest string; copy matches the board; motion watched, not only measured; mobile on both platforms, before and after. Then the board is updated with real captures of what was built.
 
+For a page with interaction, the reviewer also presses things: rapid repeats, the outermost pixels of each button, a blocked clipboard, touch, keyboard, forced colours. These find bugs that screenshots can't.
+
 ## What blocks approval
 
 Any `FAIL`. Any `NOT CHECKED` on the checks a tool can do. A new piece without the owner's instruction. A deviation that is not recorded. Stale generated files. The owner can overrule a failure; the overrule is written down as a deviation.
@@ -48,6 +50,8 @@ Say what to look at, with the links. List open questions, each with the proposal
 ## Measure, do not eyeball
 
 Use tools for layout (element inspector, layout overlay, an accessibility-tree dump) and for contrast. Check the page in a real browser on localhost, light and dark, with the keyboard, with Reduce Motion on. Never judge spacing or alignment from a screenshot by eye. Never open a production dashboard to check.
+
+A zoomed or clipped browser capture can disturb the hover state it is recording. When a capture disagrees with the computed style, retake it at native scale before changing code.
 
 ## Clean up
 

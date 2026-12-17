@@ -61,6 +61,14 @@ Hold the task and evidence constant. Change what visitors experience. For each d
 - Give each concept the same test. Can someone explain the product in three seconds, discover the interaction, predict what will happen, see what changed and find the primary action? Check with touch, keyboard and no motion. Recommend the strongest answer and name the trade-off.
 - Agreement to explore authorizes the prototypes. Build the selected direction after approval. Compare fresh captures against it, including intermediate widths, copy failure and repeated interaction. Put the built captures beside the design. Preserve existing routes, verify the link card and check inbound links when publishing is authorized.
 
+### Make a capture move
+
+A still capture can't slide a switch. Keep the capture and draw only the moving parts over it.
+- Measure the real control in the capture's own pixels: position, size, radius, inset, colours, light and dark.
+- Draw an SVG with the capture as its coordinate space, so it scales with the picture. Put a cover in the row's colour under each part to hide the original.
+- Compare a render of the drawn rest state with the bare capture, pixel by pixel.
+- The same shapes can take taps, so the picture itself is interactive. Keep the list beside it as the keyboard and screen reader path.
+
 ### Example · Device
 
 One recorded session showed a CLI flipping an iOS switch. An editorial version paired the phone with the text an agent reads. Selecting a reference highlighted its control in cobalt. Running the command flipped the switch and showed the change. An instrument version put the same session on a display with physical-looking replay keys. The first made the mapping easier to see. The second made the sequence easier to explore. The reusable decision is which relationship matters most to the visitor. Other products need their own visual choices.
@@ -78,11 +86,11 @@ One recorded session showed a CLI flipping an iOS switch. An editorial version p
 - One box above the fold with the command, one Copy button (the page's one filled button).
 - For two methods, link the secondary one from the guide or use a segmented picker when both need equal visibility. Put both commands in one grid cell so the box is as tall as the taller one in both states, and nothing moves. Measure it.
 - Recommend one first and say why in the hint. The other is one click away.
-- Copy confirms in place ("Copied") and keeps its width. On clipboard failure, select the command for manual copying.
+- Copy confirms in place and keeps its width. Beside a command, an icon alone is enough: it turns into a check. A word needs room reserved for its longest version, which shows as a lopsided gap. On clipboard failure, select the command for manual copying. Details: `interactions.md`.
 
 ## Link card and metadata
 
-- Each product has its own 1200 x 630 link card (`og:image`, `twitter:image`), built from the icon, name and page line. Never reuse another page's card: chat apps and X cache a card for days.
+- Each product has its own 1200 x 630 link card (`og:image`, `twitter:image`), built from the icon, name and page line. Its accent and its printed address are the page's, not the parent brand's or the repo's. Never reuse another page's card: chat apps and X cache a card for days.
 - The favicon, touch icon and app bar icon come from the chosen icon build, not hand copies.
 - The card is live before the link is shared.
 

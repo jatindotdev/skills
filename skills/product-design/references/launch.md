@@ -7,8 +7,9 @@ A launch is a sequence. Each step is finished and checked before the next, becau
 1. **Icon.** Chosen, finished, built for every place (see `icons.md`).
 2. **Page.** Designed first on a board, approved, built, reviewed (see `page.md`).
 3. **Link card live.** The product's own 1200 x 630 card, served from the live page (`og:image`, `twitter:image`). Fetch the card URL and the page's meta before moving on. Chat apps and X cache a card for days and cannot be refreshed, so a link posted before its card is live shows the wrong card for days. If it went out early, post it again with a fresh query string (`?ref=x`).
-4. **Clip.** A short captioned screen recording that shows the product working, in the first seconds, with no setup. Real capture, real output. The numbers on it come from the measured table.
-5. **Post.** Drafted by the agent, edited and posted by the owner. An agent never posts, likes, follows or replies.
+4. **Links.** Once the page is live, point everything at it: the repo's website field, README, package manager homepage, profile card, agent skill, link card and the parent site. Source and release links stay on the repo. Search every repo for the old address.
+5. **Clip.** A short captioned screen recording that shows the product working, in the first seconds, with no setup. Real capture, real output. The numbers on it come from the measured table.
+6. **Post.** Drafted by the agent, edited and posted by the owner. An agent never posts, likes, follows or replies.
 
 Keep a launch note per product (links, posts, results, next posts) in the owner's marketing folder, if there is one.
 
