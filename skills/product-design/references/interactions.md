@@ -35,6 +35,7 @@ An opening is the first thing anyone sees. If it stutters, the whole page feels 
 
 - **A morph is one thing becoming another.** If the first shape fades out while the second fades in, that is a cross-fade, and people notice. Build the first shape out of the same pieces as the second: the same count, each lying exactly under what it becomes. Then change their corners, fill, colour and gaps.
 - **Change one thing after another, as one shape.** First the shape fills, whole, towards a point that means something. Then it divides. Filling piece by piece with a stagger leaves stair steps and slits.
+- **When one shape closes onto another, end on its exact outline:** same centre, same size, same corner, worked out from the same values. All sides arrive together, and the target waits until they have. Closing to a nearby point looks misaligned even when the target hides the end.
 - **Take on the new colours while filling,** so there is never a full screen of plain white or black in between.
 - **Keep the real content see-through over the pieces** and swap at the moment both look identical.
 - **Nothing pops in and nothing holds still.** The first shape eases in, and each part starts before the last one ends.
