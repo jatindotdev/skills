@@ -10,9 +10,9 @@ Jatin's personal agent skills.
 
 ## product-design
 
-- How the owner wants a product designed and presented: a page, app icon, README or launch.
+- How the owner wants a product designed and presented: a page, docs, app icon, README or launch.
 - Design first on a board, three directions from reference studies, one signature idea per page, real or labelled, independent review.
-- Rules for icons (concept board, 16 px test, optical vs geometric), READMEs and the launch order (icon, page, link card, clip, post).
+- Rules for icons (concept board, 16 px test, optical vs geometric), small interactions, READMEs, docs and the launch order (icon, page, link card, clip, post).
 - Sits beside `frontend-design`, `apple-design` and `app-icons`; it adds the process and the decisions, not the craft.
 
 ## Install
